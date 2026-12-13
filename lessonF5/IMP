@@ -1,0 +1,2 @@
+1. why static init outside of class definition
+2. "" vs "\0" vs '\0' Why strcpy doesn't accept '\0'
